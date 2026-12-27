@@ -1,6 +1,6 @@
-# LLM Architecture Atlas
+# Atlas of LLM Architectures
 
-An interactive atlas of open-weight language-model architectures released in 2026, written for graduate students.
+An interactive atlas of open-weight language-model architectures, written for graduate students.
 
 **Read it:** https://xserban.github.io/llm-atlas/
 
