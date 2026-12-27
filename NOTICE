@@ -1,0 +1,13 @@
+Third-party components bundled in index.html
+
+KaTeX 0.18.10 — MIT License, Copyright (c) 2013-2020 Khan Academy and other contributors.
+  Full text: LICENSE-KaTeX. KaTeX's own fonts are included under the same licence.
+
+STIX Two Text — SIL Open Font License 1.1, Copyright (c) 2001-2021 The STIX Fonts Project Authors.
+  https://openfontlicense.org
+
+Mona Sans — SIL Open Font License 1.1, Copyright (c) 2023 GitHub, Inc.
+  https://openfontlicense.org
+
+Model names, configurations and papers belong to their respective owners. The atlas cites them;
+it does not redistribute their weights, code or papers.
